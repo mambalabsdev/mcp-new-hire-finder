@@ -1,0 +1,49 @@
+{
+  "name": "mamba-new-hire-finder",
+  "displayName": "New Hire Finder",
+  "version": "1.0.2",
+  "description": "MCP server for New Hire Finder. Find the people who started a role at a company in the last few months. Give a company domain, the titles you sell to, and a lookback window. Get one flat row per person: name, profile URL, title, start month, prior role, move type (new hire or internal promotion), and the source that found them. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/new-hire-finder",
+  "repository": "https://github.com/mambalabsdev/mcp-new-hire-finder",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "new-hire",
+    "recent-hires",
+    "job-change",
+    "sales-trigger",
+    "apify",
+    "clay",
+    "lead-generation"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/new-hire-finder",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-new-hire-finder/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-new-hire-finder": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-new-hire-finder@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
