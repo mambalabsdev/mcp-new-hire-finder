@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs New Hire Finder actor on Apify. Find the people who started a role at a company in the last few months. Give a company domain, the titles you sell to, and a lookback window. Get one flat row per person: name, profile URL, title, start month, prior role, move type (new hire or internal promotion), a first 90 days flag, a ready move line, and the source that found them.
 
+![New Hire Finder output sample](docs/screenshots/new-hire-finder.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
